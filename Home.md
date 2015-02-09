@@ -1,6 +1,6 @@
 # 欢迎访问OSharp开源框架项目
 
-OSharp相关博客地址：[http://www.cnblogs.com/guomingfeng/category/648109.html](http://www.cnblogs.com/guomingfeng/category/648109.html)
+OSharp相关博客地址：[http://www.cnblogs.com/guomingfeng/tag/OSharp%E6%A1%86%E6%9E%B6/](http://www.cnblogs.com/guomingfeng/tag/OSharp%E6%A1%86%E6%9E%B6/)
 
 项目Clone地址：https://github.com/i66soft/osharp.git
 
